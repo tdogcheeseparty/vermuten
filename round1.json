@@ -7,8 +7,8 @@
     "image_name": "start.jpeg"
     },
     {
-    "question": "Find the square root of area wall A. Round to the nearst tenth.",
-    "answer": ["18.3"],
+    "question": "Find the square root, of the area, of the bulletin board on wall B. Round to the nearst tenth.",
+    "answer": ["6.7"],
     "hint": "Use whole blocks as units",
     "image_name": "termtaube.jpeg"
     },
