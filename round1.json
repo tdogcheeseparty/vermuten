@@ -44,7 +44,7 @@
     },
     {
       "question": "The letters of the walls is your final key.  13 letters found on all walls in alpha order spell this nonsense!",
-      "answer": ["AABBCCDDDEFTT"],
+      "answer": ["aabbccdddeftt"],
       "hint": "All letters in order",
       "image_name": "Room.jpeg"
     }
