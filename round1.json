@@ -39,13 +39,13 @@
       {
       "question": "As leader 44, he was born August 4. 12 months later the Taubinator was too.  Taubinator's year is a winning combination.",
       "answer": ["titan"],
-      "hint": "Fourty Four made history",
+      "hint": "Pres Fourty Four made history",
       "image_name": "Termup.jpeg"
     },
     {
-      "question": "Motivation is your final key.  The 21 first letters from the door to the T all spell this nonsense!",
-      "answer": ["caolcbpscdgpscouldtdl"],
-      "hint": "clockwise just list 'em out",
+      "question": "The letters of the walls is your final key.  13 letters found on all walls in alpha order spell this nonsense!",
+      "answer": ["AACCBBDDDEFTT"],
+      "hint": "All letters in order",
       "image_name": "Room.jpeg"
     }
   ],
