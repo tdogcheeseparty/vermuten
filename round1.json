@@ -9,7 +9,7 @@
     {
     "question": "Find the square root of area wall A. Round to the nearst tenth.",
     "answer": ["18.3"],
-    "hint": "Use blocks as units",
+    "hint": "Use whole blocks as units",
     "image_name": "termtaube.jpeg"
     },
     {
